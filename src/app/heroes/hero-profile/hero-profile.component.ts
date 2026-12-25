@@ -1,4 +1,4 @@
-import {Component, OnInit} from '@angular/core';
+import {ChangeDetectionStrategy, Component, OnInit} from '@angular/core';
 import {ActivatedRoute} from '@angular/router';
 import {IHero} from '../../common/models/hero';
 import {HeroesService} from '../../common/services/heros/heroes.service';
@@ -6,7 +6,9 @@ import {HeroesService} from '../../common/services/heros/heroes.service';
 @Component({
   selector: 'app-hero-profile',
   templateUrl: './hero-profile.component.html',
-  styleUrls: ['./hero-profile.component.scss']
+  styleUrls: ['./hero-profile.component.scss'],
+  changeDetection: ChangeDetectionStrategy.Eager,
+  standalone: false
 })
 export class HeroProfileComponent implements OnInit {
   hero: IHero;

@@ -1,9 +1,11 @@
-import {Component, OnInit} from '@angular/core';
+import {ChangeDetectionStrategy, Component, OnInit} from '@angular/core';
 
 @Component({
   selector: 'app-no-data',
   templateUrl: './no-data.component.html',
-  styleUrls: ['./no-data.component.scss']
+  styleUrls: ['./no-data.component.scss'],
+  changeDetection: ChangeDetectionStrategy.Eager,
+  standalone: false
 })
 export class NoDataComponent implements OnInit {
 

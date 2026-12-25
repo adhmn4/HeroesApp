@@ -1,7 +1,6 @@
 import {BrowserModule} from '@angular/platform-browser';
-import {NgModule} from '@angular/core';
+import {NgModule, provideZoneChangeDetection} from '@angular/core';
 import {BrowserAnimationsModule} from '@angular/platform-browser/animations';
-import { RatingModule } from 'ng-starrating';
 
 import {AppComponent} from './app.component';
 
@@ -18,12 +17,11 @@ import {SharedModule} from './common/shared.module';
     BrowserModule,
     BrowserAnimationsModule,
     MDBBootstrapModule.forRoot(),
-    RatingModule,
     FormsModule,
     SharedModule,
     RouterModule.forRoot([{ path: '', loadChildren: () => import('./heroes/heroes.module').then(m => m.HeroesModule) }])
   ],
-  providers: [],
+  providers: [provideZoneChangeDetection()],
   bootstrap: [AppComponent]
 })
 export class AppModule {

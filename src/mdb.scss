@@ -1,0 +1,20 @@
+// angular-bootstrap-md/assets/scss/mdb.scss, copied because it uses webpack's "~" prefix, which the esbuild-based
+// Angular CLI doesn't resolve. Same partials in the same order; only the two "~" paths differ.
+$image-path: 'angular-bootstrap-md/assets/img';
+
+@import '@angular/cdk/overlay-prebuilt.css';
+@import 'angular-bootstrap-md/assets/scss/core/overlay';
+@import 'angular-bootstrap-md/assets/scss/core/bootstrap/functions';
+@import 'angular-bootstrap-md/assets/scss/core/bootstrap/variables';
+@import 'angular-bootstrap-md/assets/scss/core/bootstrap/rfs';
+@import 'angular-bootstrap-md/assets/scss/core/mixins';
+@import 'angular-bootstrap-md/assets/scss/core/colors';
+@import 'angular-bootstrap-md/assets/scss/core/variables';
+@import 'angular-bootstrap-md/assets/scss/core/global';
+@import 'angular-bootstrap-md/assets/scss/core/helpers';
+@import 'angular-bootstrap-md/assets/scss/core/typography';
+@import 'angular-bootstrap-md/assets/scss/core/masks';
+@import 'angular-bootstrap-md/assets/scss/core/waves';
+@import 'angular-bootstrap-md/assets/scss/core/msc/forms';
+@import 'angular-bootstrap-md/assets/scss/core/directives';
+@import 'angular-bootstrap-md/assets/scss/msc';

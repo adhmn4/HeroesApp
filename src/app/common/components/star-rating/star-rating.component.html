@@ -1,0 +1,6 @@
+<div class="stars" [title]="value" (mouseleave)="hovered = 0">
+  @for (star of stars; track star) {
+    <span class="star" [class.on]="star <= (hovered || value)" [style.color]="star <= (hovered || value) ? checkedcolor : uncheckedcolor"
+          [style.font-size]="size" [style.width]="size" [title]="star" (mouseenter)="hovered = star" (click)="select(star)"></span>
+  }
+</div>

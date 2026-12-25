@@ -1,4 +1,4 @@
-import {AfterViewInit, ChangeDetectorRef, Component, ElementRef, HostListener, OnInit, ViewChild} from '@angular/core';
+import {AfterViewInit, ChangeDetectionStrategy, ChangeDetectorRef, Component, ElementRef, HostListener, OnInit, ViewChild} from '@angular/core';
 import {MdbTableDirective, MdbTablePaginationComponent} from 'angular-bootstrap-md';
 import {IHero} from '../../common/models/hero';
 import {HeroesService} from '../../common/services/heros/heroes.service';
@@ -6,7 +6,9 @@ import {HeroesService} from '../../common/services/heros/heroes.service';
 @Component({
   selector: 'app-heroes-list',
   templateUrl: './heroes-list.component.html',
-  styleUrls: ['./heroes-list.component.scss']
+  styleUrls: ['./heroes-list.component.scss'],
+  changeDetection: ChangeDetectionStrategy.Eager,
+  standalone: false
 })
 export class HeroesListComponent implements OnInit, AfterViewInit {
   @ViewChild(MdbTableDirective, {static: true}) mdbTable: MdbTableDirective;
