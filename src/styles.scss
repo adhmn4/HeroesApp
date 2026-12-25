@@ -6,3 +6,8 @@
   max-width: 120px;
   height: 120px;
 }
+// angular-bootstrap-md 15 dropped this rule; without it the menu links stretch to the full row on small screens.
+a.waves-effect,
+a.waves-light {
+  display: inline-block;
+}

@@ -1,0 +1,11 @@
+.stars {
+  cursor: pointer;
+}
+
+.star {
+  display: inline-block;
+
+  &::before {
+    content: '\2605';
+  }
+}

@@ -5,7 +5,6 @@ import {HeroesListComponent} from './heroes-list/heroes-list.component';
 import {HeroesComponent} from './heroes/heroes.component';
 import {FormsModule} from '@angular/forms';
 import {MDBBootstrapModule} from 'angular-bootstrap-md';
-import {RatingModule} from 'ng-starrating';
 import {HeroProfileComponent} from './hero-profile/hero-profile.component';
 import {SharedModule} from '../common/shared.module';
 
@@ -23,7 +22,6 @@ const routes: Routes = [
     RouterModule.forChild(routes),
     FormsModule,
     MDBBootstrapModule.forRoot(),
-    RatingModule,
     SharedModule
   ]
 })

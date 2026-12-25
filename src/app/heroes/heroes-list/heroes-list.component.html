@@ -38,8 +38,8 @@
             {{el.power}}
           </td>
           <td *ngIf="i+1 >= mdbTablePagination.firstItemIndex && i < mdbTablePagination.lastItemIndex">
-            <star-rating [value]="el.rate" checkedcolor="#675af2" uncheckedcolor="rgba(0, 0, 0, 0.26)" size="24px"
-                         readonly="false" (rate)="onRate($event, i)"></star-rating>
+            <app-star-rating [value]="el.rate" checkedcolor="#675af2" uncheckedcolor="rgba(0, 0, 0, 0.26)" size="24px"
+                             (rate)="onRate($event, i)"></app-star-rating>
           </td>
         </tr>
         </tbody>
